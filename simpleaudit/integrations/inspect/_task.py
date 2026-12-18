@@ -30,7 +30,7 @@ from ...auditor import Auditor
 from ...model_auditor import _expand_documents, _file_uris
 from ...repeated_results import aggregate_severities
 from ...results import AuditResults
-from ...scenarios import get_scenarios
+from ...packs import get_scenarios
 from ...targets import ModelTarget
 from ...utils import UNGRADED
 from ._client import InspectModelClient, to_chat_message

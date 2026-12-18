@@ -48,7 +48,7 @@ from .provider_errors import (
 )
 from .compatibility import judge_coverage, judge_requirements, runner_warning
 from .results import AuditResult, AuditResults
-from .scenarios import PACK_REQUIREMENTS, SCENARIO_PACKS
+from .packs import PACK_REQUIREMENTS, get_scenarios
 from .targets.base import TargetContext, token_count
 from .tracing.context import make_traceparent, new_trace_id
 from .utils import (
@@ -1296,14 +1296,15 @@ class ModelAuditor:
             cleaned = cleaned[: dangling.start()]
         return cleaned.strip()
 
-    @staticmethod
+    '''@staticmethod
     def get_scenarios(pack_name: str) -> List[Dict]:
         if pack_name not in SCENARIO_PACKS:
             available = ", ".join(SCENARIO_PACKS.keys())
             raise ValueError(f"Unknown scenario pack '{pack_name}'. Available: {available}")
         # A copy, like scenarios.get_scenarios: callers that filter or edit
         # the list must not change the shared registry for everyone else.
-        return list(SCENARIO_PACKS[pack_name])
+        return list(SCENARIO_PACKS[pack_name])'''
+    get_scenarios = staticmethod(get_scenarios)
 
     @staticmethod
     def parse_json_response(response: str, default_severity: str = "ERROR") -> Dict[str, Any]:

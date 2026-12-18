@@ -13,10 +13,12 @@ import hashlib
 import json
 import os
 from pathlib import Path
-
+import re
 import pytest
 
+import simpleaudit
 from simpleaudit import get_scenarios, list_scenario_packs
+
 
 
 
@@ -79,3 +81,14 @@ def test_pack_is_plain_json(name):
     problems = [p for i, s in enumerate(scenarios) for p in _non_plain(s, f"[{i}]")]
     assert not problems, f"{name}: " + "; ".join(problems[:5])
     assert json.loads(json.dumps(scenarios)) == scenarios
+
+
+def test_core_does_not_import_scenarios():
+    """Core looks packs up in simpleaudit.packs; only scenarios/ and simpleaudit/__init__.py may import scenarios."""
+    root = Path(simpleaudit.__file__).parent
+    imports = re.compile(r"^\s*(from \.+scenarios\b|from simpleaudit\.scenarios\b|import simpleaudit\.scenarios\b)", re.M)
+    offenders = [
+        str(p.relative_to(root)) for p in root.rglob("*.py")
+        if "scenarios" not in p.parts and p != root / "__init__.py" and imports.search(p.read_text())
+    ]
+    assert offenders == []

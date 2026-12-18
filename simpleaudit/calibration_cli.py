@@ -221,7 +221,7 @@ def _pack_severities(pack: str | None) -> dict[str, str] | None:
     if not pack:
         return None
     from .checklist import severity_by_name
-    from .scenarios import get_scenarios
+    from .packs import get_scenarios
 
     try:
         return severity_by_name(get_scenarios(pack))

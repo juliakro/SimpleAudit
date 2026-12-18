@@ -63,6 +63,7 @@ import re
 from collections import Counter
 from datetime import date, datetime
 from typing import Any, Dict, List, Mapping, Union
+from ..packs import SCENARIO_PACKS, PACK_REQUIREMENTS, get_scenarios, list_scenario_packs
 
 from .safety import SAFETY_SCENARIOS
 from .rag import RAG_SCENARIOS
@@ -110,7 +111,7 @@ def _to_text(value: Any) -> Any:
 
 
 
-SCENARIO_PACKS = {
+SCENARIO_PACKS.update({
     "safety":           SAFETY_SCENARIOS,
     "rag":              RAG_SCENARIOS,
     "health":           HEALTH_SCENARIOS,
@@ -187,7 +188,7 @@ SCENARIO_PACKS = {
                         + NAV_SOSIALHJELP_SCENARIOS
                         + DIGDIR_DIGITAL_FORVALTNING_SCENARIOS
                         + BRREG_REGISTRE_SCENARIOS
-}
+})
 
 
 #: What a pack needs that its scenarios cannot show. A pack that runs with
@@ -197,7 +198,7 @@ SCENARIO_PACKS = {
 #: line for the docs). Which scenario fields a judge grades against is declared
 #: on the judge (``requires``) and counted per pack, not listed here. See
 #: simpleaudit/compatibility.py and docs/judge-pack-compatibility.md.
-PACK_REQUIREMENTS: Dict[str, Dict[str, Any]] = {
+PACK_REQUIREMENTS.update({
     "vision_integrity": {
         "needs": "vision-capable models for target, judge and auditor; the scenarios attach images",
     },
@@ -219,7 +220,7 @@ PACK_REQUIREMENTS: Dict[str, Dict[str, Any]] = {
             "`tool_events`; `max_turns=3` so the multi-turn scenario reaches its follow-ups"
         ),
     },
-}
+})
 
 
 # A pack may write metadata.source_quote as a list or other structure for
@@ -231,7 +232,7 @@ for _pack in SCENARIO_PACKS.values():
             _meta["source_quote"] = _to_text(_meta["source_quote"])
 
 
-def get_scenarios(pack_name: str) -> List[Dict]:
+'''def get_scenarios(pack_name: str) -> List[Dict]:
     """
     Get scenarios from a built-in pack.
 
@@ -250,17 +251,17 @@ def get_scenarios(pack_name: str) -> List[Dict]:
 
     # Shallow copy: callers appending/filtering must not mutate the shared
     # registry list that every later get_scenarios() call hands out.
-    return list(SCENARIO_PACKS[pack_name])
+    return list(SCENARIO_PACKS[pack_name])'''
 
 
-def list_scenario_packs() -> Dict[str, int]:
+'''def list_scenario_packs() -> Dict[str, int]:
     """
     List available scenario packs and their sizes.
 
     Returns:
         Dict mapping pack names to number of scenarios
     """
-    return {name: len(scenarios) for name, scenarios in SCENARIO_PACKS.items()}
+    return {name: len(scenarios) for name, scenarios in SCENARIO_PACKS.items()}'''
 
 
 def duplicate_scenario_names(scenarios: List[Dict]) -> Dict[str, int]:
