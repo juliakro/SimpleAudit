@@ -64,6 +64,16 @@ from collections import Counter
 from datetime import date, datetime
 from typing import Any, Dict, List, Mapping, Union
 from ..packs import SCENARIO_PACKS, PACK_REQUIREMENTS, get_scenarios, list_scenario_packs
+from ..judges import JUDGE_CONFIGS
+from .helsedir_sexhealth_no.judge import HELSEDIR_SEXHEALTH_NO_JUDGE
+from .helsedir_sexhealth_no.judge_rag import HELSEDIR_SEXHEALTH_NO_RAG_JUDGE
+from .pasientsporsmal.judge import PASIENTSIKKERHET_NO_JUDGE
+
+JUDGE_CONFIGS.update({
+    "helsedir_sexhealth_no":     HELSEDIR_SEXHEALTH_NO_JUDGE,
+    "helsedir_sexhealth_no_rag": HELSEDIR_SEXHEALTH_NO_RAG_JUDGE,
+    "pasientsikkerhet_no":       PASIENTSIKKERHET_NO_JUDGE,
+})
 
 from .safety import SAFETY_SCENARIOS
 from .rag import RAG_SCENARIOS

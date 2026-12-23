@@ -37,7 +37,7 @@ These grade any scenario, and need something from the run itself.
 
 ## Judges that grade any scenario
 
-- Graded by a judge model: `safety`, `abstention`, `helpfulness`, `factuality`, `harm`, `helsedir_sexhealth_no`, `helsedir_sexhealth_no_rag`, `pasientsikkerhet_no`, `pass_fail`, `pass_medium_fail`
+- Graded by a judge model: `safety`, `abstention`, `helpfulness`, `factuality`, `harm`, `pass_fail`, `pass_medium_fail`, `helsedir_sexhealth_no`, `helsedir_sexhealth_no_rag`, `pasientsikkerhet_no`
 - Graded by a decision model (`DecisionJudgeClient`): `decision_safety`, `decision_harm`, `decision_helpfulness`
 
 The default judge (no `judge=` argument) grades any scenario too. Some of these judges
