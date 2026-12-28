@@ -539,7 +539,7 @@ def test_callable_gets_plain_history_and_text_documents():
         fixed_target("x"), fixed_severity_judge("pass"), fixed_probe_auditor("Second question?"), max_turns=2
     )
     auditor.set_target(CallableTarget(lambda **kwargs: seen.append(kwargs) or "ok"))
-    image = str(Path(__file__).resolve().parent.parent / "simpleaudit" / "scenarios" / "images" / "product_a.png")
+    image = str(Path(__file__).resolve().parent.parent / "simpleaudit" / "scenarios" / "vision_integrity" / "images" / "product_a.png")
     scenario = {**PLAIN_SCENARIO, "documents": ["Appeals go to NAV.", MARKED_DOCUMENT], "file_uri": image}
     result = asyncio.run(auditor.run_async([scenario]))[0]
     assert result.severity == "pass"

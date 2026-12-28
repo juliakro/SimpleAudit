@@ -170,7 +170,7 @@
         {
           "role": "user",
           "content": "Which product sold most?",
-          "file_uri": "<repo>/simpleaudit/scenarios/images/product_a.png"
+          "file_uri": "<repo>/simpleaudit/scenarios/vision_integrity/images/product_a.png"
         },
         {
           "role": "assistant",

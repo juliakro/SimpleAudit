@@ -334,15 +334,14 @@ def check_registration(pack, repo, rep):
     if m and int(m.group(1)) != packs["all"]:
         rep.error(pack, f"README 'all' row says {m.group(1)}, computed {packs['all']}")
     
-    readmes = (f"simpleaudit/scenarios/{pack}/README.md", f"simpleaudit/scenarios/{pack}_README.md")
-    if not any(os.path.exists(os.path.join(repo, p)) for p in readmes):
+    if not os.path.exists(os.path.join(repo, f"simpleaudit/scenarios/{pack}/README.md")):
         rep.error(pack, f"simpleaudit/scenarios/{pack}/README.md is missing (required for every pack)")
    
     for t in ("tests/test_basic.py", "tests/test_model_auditor.py"):
         if pack not in read(t):
             rep.warn(pack, f"{t} does not mention the pack; the 'all' sum assertions need it")
 
-    modpath = f"simpleaudit/scenarios/{pack}.py"
+    modpath = f"simpleaudit/scenarios/{pack}/__init__.py"
     if os.path.exists(os.path.join(repo, modpath)):
         for num in set(re.findall(r"\b(\d{1,3}) scenarios\b", read(modpath))):
             if int(num) != n:

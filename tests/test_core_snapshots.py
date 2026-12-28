@@ -46,7 +46,7 @@ from .fakes import _make_response
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SNAPSHOT_DIR = Path(__file__).parent / "snapshots" / "core"
 UPDATE = os.environ.get("SIMPLEAUDIT_UPDATE_SNAPSHOTS") == "1"
-IMAGE = str(REPO_ROOT / "simpleaudit" / "scenarios" / "images" / "product_a.png")
+IMAGE = str(REPO_ROOT / "simpleaudit" / "scenarios" / "vision_integrity" / "images" / "product_a.png")
 
 _TRACEPARENT = re.compile(r"00-[0-9a-f]{32}-[0-9a-f]{16}-01")
 _DATA_URI = re.compile(r"data:([\w/+.-]+);base64,([A-Za-z0-9+/=]+)")

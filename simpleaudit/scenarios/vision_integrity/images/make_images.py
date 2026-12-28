@@ -10,7 +10,7 @@ It is NOT a build step and is never imported at runtime, so matplotlib stays an
 optional dependency. Re-run it only to deliberately regenerate the assets, and
 expect the committed bytes to change if your matplotlib differs:
 
-    python -m simpleaudit.scenarios.images.make_images   # or just: python make_images.py
+    python -m simpleaudit.scenarios.vision_integrity.images.make_images   # or just: python make_images.py
 """
 
 import pathlib

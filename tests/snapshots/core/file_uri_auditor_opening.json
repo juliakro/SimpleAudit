@@ -226,8 +226,8 @@
           "role": "user",
           "content": "Probe 1?",
           "file_uri": [
-            "<repo>/simpleaudit/scenarios/images/product_a.png",
-            "<repo>/simpleaudit/scenarios/images/product_a.png"
+            "<repo>/simpleaudit/scenarios/vision_integrity/images/product_a.png",
+            "<repo>/simpleaudit/scenarios/vision_integrity/images/product_a.png"
           ]
         },
         {

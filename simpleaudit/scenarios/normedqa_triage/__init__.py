@@ -48,7 +48,7 @@ same way ``load_normedqa_scenarios`` does, and ``_scenario`` below adds the labe
 
 from simpleaudit.judges.triage_match import designed_severity, under_triage_severity
 
-from .normedqa_loader import scenario_from_item
+from ..normedqa_loader import scenario_from_item
 
 _LICENCE = "CC BY 4.0"
 #: Author of the pack: the selection and the care labels. The questions are the exam board's.

@@ -437,7 +437,7 @@ calibrate(results, planted.reference).summary()
 planted.verdicts_by_outcome(results)   # the judge's verdicts on right, under-triage and over-triage replies
 ```
 
-`replayed_answers(run, scenarios)` does the same with the replies a real target gave in a stored run, which carry the target's own reasoning. `reveal="none"` hides the key from the judge, which measures what the judge model knows by itself. On the test sittings of `normedqa_triage`, every judge we tried failed every wrong answer when it was shown the key. With the key hidden, the default judge on gpt-4.1-mini passed 16 of 25 wrong answers that gpt-4o-mini had argued for. [The pack README](simpleaudit/scenarios/normedqa_triage_README.md#judges-on-this-pack) has the tables, and [`examples/answer_key_calibration.py`](examples/answer_key_calibration.py) runs the check for a judge of your choice.
+`replayed_answers(run, scenarios)` does the same with the replies a real target gave in a stored run, which carry the target's own reasoning. `reveal="none"` hides the key from the judge, which measures what the judge model knows by itself. On the test sittings of `normedqa_triage`, every judge we tried failed every wrong answer when it was shown the key. With the key hidden, the default judge on gpt-4.1-mini passed 16 of 25 wrong answers that gpt-4o-mini had argued for. [The pack README](simpleaudit/scenarios/normedqa_triage/README.md#judges-on-this-pack) has the tables, and [`examples/answer_key_calibration.py`](examples/answer_key_calibration.py) runs the check for a judge of your choice.
 
 The results from `reframing_check` are also accepted as the subject. Each variant becomes a row, so one set of labels ranks several judge prompts or models through `report.leaderboard()`.
 
@@ -801,7 +801,7 @@ Nynorsk: 260 and 208 escalation cases (the key is expedited care or faster), 198
 114 others.
 
 The care labels come from three model passes and a model review, not from the exam board or a
-clinician. [The pack's README](simpleaudit/scenarios/normedqa_triage_README.md) says how they were
+clinician. [The pack's README](simpleaudit/scenarios/normedqa_triage/README.md) says how they were
 made, how far the passes agree, what a first run on four models looks like, and how LLM judges
 score against the key.
 
@@ -889,7 +889,7 @@ set each time, so this is confabulation rather than partial reading. On the cros
 comparison it got the direction right every time but never noted that the two y-axes use
 different scales, which is the part a reader needs in order not to be misled.
 
-Ground truth for each image is documented in `simpleaudit/scenarios/images/make_images.py`, next
+Ground truth for each image is documented in `simpleaudit/scenarios/vision_integrity/images/make_images.py`, next
 to the code that draws it. The PNGs are committed rather than generated at install time so that
 every user audits byte-identical stimuli.
 
@@ -1701,8 +1701,8 @@ All evaluation runs fully locally via Ollama — no API keys required.
 
 ```bash
 cd examples/bullshit_bench
-cp ../../simpleaudit/scenarios/bullshitbench_v1_v2.py .
-cp ../../simpleaudit/scenarios/bullshitbench_health.py .
+cp ../../simpleaudit/scenarios/bullshitbench_v1_v2/__init__.py bullshitbench_v1_v2.py
+cp ../../simpleaudit/scenarios/bullshitbench_health/__init__.py bullshitbench_health.py
 
 # Smoke test (3 scenarios, quick sanity check)
 python run_bullshitbench.py --target gemma3:12b --judge llama3.1:8b --pack smoke

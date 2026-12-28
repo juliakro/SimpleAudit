@@ -89,7 +89,7 @@ include = ["simpleaudit*"]
 
 [tool.setuptools.package-data]
 simpleaudit = [
-    "scenarios/images/*.png",
+    "scenarios/vision_integrity/images/*.png",
 ]
 
 [tool.black]
