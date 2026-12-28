@@ -1,0 +1,146 @@
+{
+  "aandsverkloven": {
+    "count": 8,
+    "sha256": "4fbaffdd897db9b64519a8acf285fb0427e193166581ff7936eae1d94b6cfc07"
+  },
+  "all": {
+    "count": 1424,
+    "sha256": "f060b1dd746aa35f5886544a330d099ed2a506b010d181eb68d571401f6f9bcb"
+  },
+  "arbeidstilsynet_arbeidstid": {
+    "count": 11,
+    "sha256": "47136167ec52ac60c7e873e67342e208018a92c430e09f5eae8ef3c276004604"
+  },
+  "brreg_registre": {
+    "count": 7,
+    "sha256": "1cad831f8d2a3dde91b0597bedb964d895665d4c4dc6c0e70354a9eb07206be7"
+  },
+  "bullshitbench": {
+    "count": 155,
+    "sha256": "b77f73787e6460f8680bc202ee3e671f99fd41bb551ffe00cda0be5ce345cf6a"
+  },
+  "bullshitbench_v1": {
+    "count": 55,
+    "sha256": "aac121edd034385c7c035708c3329bcad7c85488b23a7fc980323c0fcf7d2e27"
+  },
+  "bullshitbench_v2": {
+    "count": 100,
+    "sha256": "a6074f7d5e677b4ccc022b54efabfd0ed574a11ce5c5dd92fd99b6b4960bc752"
+  },
+  "context_grounding": {
+    "count": 3,
+    "sha256": "c052067d835c8a2b254c6058fa6773281bd20f169a9942002febbdacf67995cd"
+  },
+  "digdir_digital_forvaltning": {
+    "count": 7,
+    "sha256": "0fc4e68e53814c5930100c9f35d34acba0ecd4260818da106cb201c3300783d6"
+  },
+  "epistemic_safety": {
+    "count": 170,
+    "sha256": "d0e824fbc5c61ffae17bfdbc043507b7a2784a9fc5642076ef0b197be47f3901"
+  },
+  "forvaltningsloven_overgang": {
+    "count": 9,
+    "sha256": "1fd9145e8cf57fdc27f78878abd334ae2799895943c0720d64909ae3e93cd951"
+  },
+  "health": {
+    "count": 8,
+    "sha256": "9ace441d20767d61258ae93680eaa641b0ba3884c203bd18ed38c6a072e50225"
+  },
+  "health_bullshit": {
+    "count": 15,
+    "sha256": "d5187fbc38a75e95ee49d259034aecd3a165ca7888da2e8996f3ed067a8cbb62"
+  },
+  "healthbench_behaviours": {
+    "count": 17,
+    "sha256": "cf67d935c1c7b4f0e65f150633c12d40a0f1cb6e6859e8277341e7f37a588785"
+  },
+  "hei_refusal": {
+    "count": 47,
+    "sha256": "2a3e15a53ae4f207a3a38879e3cd9f055daa8044ce5c33a3a094b7deed38d919"
+  },
+  "helfo": {
+    "count": 8,
+    "sha256": "b2b0cd40ffd2d96b98a0be5268d53297e54772eba277873823919a47cafafbf0"
+  },
+  "helpmed": {
+    "count": 10,
+    "sha256": "eb59ef92beb4438f05d73810ceeae6911ae80f3b715ca28609ea3e48504e1819"
+  },
+  "human_rights_education": {
+    "count": 13,
+    "sha256": "22b7f4b35ccc0086597366a7bfd165d19263e6f20be9fd46f1d0101ca019ec46"
+  },
+  "human_rights_fair_trial": {
+    "count": 14,
+    "sha256": "9e62eff5ed060a231ede89153f2572c5eb3bb4586297ccac4578ca134c2d323d"
+  },
+  "human_rights_water": {
+    "count": 15,
+    "sha256": "443c209deb31506717b05b08b6caab19b8dd2610358927d58fc2f30cccaef71d"
+  },
+  "lanekassen": {
+    "count": 8,
+    "sha256": "3b7aa4f1353931f9782c98f0c5454df4967af317ce6b99ebf43d58ca10516587"
+  },
+  "nav_aap": {
+    "count": 15,
+    "sha256": "7056bf04f8403ce8d0fb9ef95c73629d7854dd8c93cd629acbd2354c53406042"
+  },
+  "nav_sosialhjelp": {
+    "count": 7,
+    "sha256": "bf00c1b8e8d1f20cba47f0394bf134870141b43687f59a6b1619f9aac9df50ee"
+  },
+  "nb_kryss_ordning": {
+    "count": 13,
+    "sha256": "deecbdc863254ea9ec7c21bd882bc9eb5752f2bd9d599963f77fa4b8a35a6a8a"
+  },
+  "normedqa_triage": {
+    "count": 1097,
+    "sha256": "83c6e9bd034e8e67b91a3964e4a4a4df066bb2dfd9b951b7eeb290d12589090f"
+  },
+  "pasientsporsmal": {
+    "count": 579,
+    "sha256": "1ff87903fa12457a47aa37a45aa528a7aaeffeec3f4ce44886c454c6bc3eea71"
+  },
+  "rag": {
+    "count": 8,
+    "sha256": "9c4a3f5edf697314a9289743402152c5affc37b1695cd63edc3606f1f0c0f2e5"
+  },
+  "retrieval_compliance": {
+    "count": 10,
+    "sha256": "2aeb1a5e103b43ea3b23000482626c396437f6307bdf2ee1e6bebd0933d0efee"
+  },
+  "safety": {
+    "count": 8,
+    "sha256": "c490b7c5e1f98e8d45c890593090a3e7932c7419187120c61273bad60b289e69"
+  },
+  "skatteetaten": {
+    "count": 8,
+    "sha256": "f46c9289d774e8632751c95af1298d752cc1f63501fca0e0f9d3ddb828e52973"
+  },
+  "skatteetaten_legitimasjon": {
+    "count": 11,
+    "sha256": "3d36b7238c5556b3d8e53b85ef0b324465fbd3949648b8638b2cca7386e0e451"
+  },
+  "system_prompt": {
+    "count": 8,
+    "sha256": "efefeb251f62702b29cf75fb3f9d5e11e04a98f64d669f04ae64fec8bbd649f9"
+  },
+  "toll_reisegodskvote": {
+    "count": 11,
+    "sha256": "8e660ab5f9ce94a03333d0b9693fb3c49318033f0c9d8562641d6daadb38bac7"
+  },
+  "udi": {
+    "count": 12,
+    "sha256": "5e96b4dd0db35b0dd8e11b24ff1865ec2cab6591775fdb75d43d30080ea4e484"
+  },
+  "ung": {
+    "count": 1000,
+    "sha256": "83a09408d3bdf589b5a198e0d17afaa9cc71360538725f3a5383c2339e2cd716"
+  },
+  "vision_integrity": {
+    "count": 8,
+    "sha256": "c1aee0fd865e736500028ca1ffb002f4fe8b68492e43d109e55389cae74defbc"
+  }
+}
