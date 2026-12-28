@@ -248,7 +248,7 @@ def _table(header: Sequence[str], rows: Sequence[Sequence[str]]) -> List[str]:
 def render_markdown() -> str:
     """The text of ``docs/judge-pack-compatibility.md`` for the current registries."""
     from .judges import JUDGE_CONFIGS
-    from .scenarios import PACK_REQUIREMENTS, SCENARIO_PACKS
+    from .packs import PACK_REQUIREMENTS, SCENARIO_PACKS
 
     needs = {name: judge_requirements(config) for name, config in JUDGE_CONFIGS.items()}
     fields: List[str] = []

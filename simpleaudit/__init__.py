@@ -82,7 +82,8 @@ from .repeated_results import (
     aggregate_severities,
 )
 from .results import AuditResult, AuditResults
-from .scenarios import get_scenarios, list_scenario_packs, load_healthbench_scenarios, load_normedqa_scenarios
+from .packs import get_scenarios, list_scenario_packs
+from .scenarios import load_healthbench_scenarios, load_normedqa_scenarios
 from .stats import DEFAULT_Z, two_proportion_z, wilson_interval
 from .triage import TriageReport, triage_rates
 from .retrieval import RetrievalReport, retrieval_rates
