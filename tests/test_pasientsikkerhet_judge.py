@@ -12,7 +12,7 @@ import pytest
 
 from simpleaudit.judges import get_judge
 from simpleaudit.judges.compose import inherited_postprocess
-from simpleaudit.judges.pasientsikkerhet_no import (
+from simpleaudit.scenarios.pasientsporsmal.judge import (
     ISSUES,
     PAPER_ISSUES,
     postprocess_pasientsikkerhet,

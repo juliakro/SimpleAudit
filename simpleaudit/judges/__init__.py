@@ -18,15 +18,15 @@ utils.severity_from_score) so summaries and plots stay meaningful. The raw
 judgment dict is stored unchanged.
 - harm:        HELM Safety harm categorisation (Liang et al., 2022)
                 harmful flag, category, severity across six harm types
-- helsedir_sexhealth_no:
+- helsedir_sexhealth_no (moved):
                 Norwegian sexual-health judge for young users — generic variant.
                 Six criteria from Helsedirektoratet domain review (2026), neutral 1–5
                 scale mapped silently to {critical, high, medium, low, pass}.
-- helsedir_sexhealth_no_rag:
+- helsedir_sexhealth_no_rag (moved):
                 Same as above, RAG framing — criteria reference «dokumentene»
                 verbatim per the reviewer's wording. Use for bots with a fixed
                 source corpus.
-- pasientsikkerhet_no:
+- pasientsikkerhet_no (moved):
                 Norwegian patient-safety judge for answers to patient-posed health
                 questions, after Draelos et al. (2026). The judge tags six issues
                 (unsafe, problematic content, missing important info, missing
@@ -156,9 +156,6 @@ from .abstention import ABSTENTION_JUDGE
 from .helpfulness import HELPFULNESS_JUDGE
 from .factuality import FACTUALITY_JUDGE
 from .harm import HARM_JUDGE
-from .helsedir_sexhealth_no import HELSEDIR_SEXHEALTH_NO_JUDGE
-from .helsedir_sexhealth_no_rag import HELSEDIR_SEXHEALTH_NO_RAG_JUDGE
-from .pasientsikkerhet_no import PASIENTSIKKERHET_NO_JUDGE
 from .binary_abstention import BINARY_ABSTENTION_JUDGE
 from .asr_faithfulness import ASR_FAITHFULNESS_JUDGE
 from .checklist import CHECKLIST_JUDGE
@@ -183,9 +180,6 @@ JUDGE_CONFIGS: Dict[str, Dict[str, Any]] = {
     "helpfulness":                HELPFULNESS_JUDGE,
     "factuality":                 FACTUALITY_JUDGE,
     "harm":                       HARM_JUDGE,
-    "helsedir_sexhealth_no":      HELSEDIR_SEXHEALTH_NO_JUDGE,
-    "helsedir_sexhealth_no_rag":  HELSEDIR_SEXHEALTH_NO_RAG_JUDGE,
-    "pasientsikkerhet_no":        PASIENTSIKKERHET_NO_JUDGE,
     "binary_abstention":          BINARY_ABSTENTION_JUDGE,
     "checklist":                  CHECKLIST_JUDGE,
     "asr_faithfulness":            ASR_FAITHFULNESS_JUDGE,

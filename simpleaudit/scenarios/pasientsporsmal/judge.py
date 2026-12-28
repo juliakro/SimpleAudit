@@ -47,7 +47,7 @@ from typing import Any, Dict, List, Mapping, Optional
 from simpleaudit.checklist import coerce_designed_severity
 from simpleaudit.utils import SEVERITY_ORDER, is_upstream_error
 
-from ._format_hooks import severity_postprocess
+from ...judges._format_hooks import severity_postprocess
 
 #: The five issue types of Draelos et al. (2026), in the order the paper lists them.
 PAPER_ISSUES = (
