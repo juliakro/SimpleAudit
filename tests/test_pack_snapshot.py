@@ -31,6 +31,7 @@ PLAIN = (str, int, float, bool, type(None))
 """Count and hash of a pack. A reordered pack is a changed pack."""
 def fingerprint(scenarios):
     blob = json.dumps(scenarios, sort_keys=True, ensure_ascii=False)
+    blob = re.sub(r'"[^"]*/images/', '"images/', blob)
     return {"count": len(scenarios), "sha256": hashlib.sha256(blob.encode("utf-8")).hexdigest()}
 
 
