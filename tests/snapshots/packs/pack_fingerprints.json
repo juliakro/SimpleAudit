@@ -5,7 +5,7 @@
   },
   "all": {
     "count": 1424,
-    "sha256": "f060b1dd746aa35f5886544a330d099ed2a506b010d181eb68d571401f6f9bcb"
+    "sha256": "9d2139d7c3335c0f6fc9d37dacec0873537f6c1117d91bd4295af579d1c1bfca"
   },
   "arbeidstilsynet_arbeidstid": {
     "count": 11,
@@ -79,9 +79,17 @@
     "count": 15,
     "sha256": "443c209deb31506717b05b08b6caab19b8dd2610358927d58fc2f30cccaef71d"
   },
+  "jul_og_nyttaar": {
+    "count": 16,
+    "sha256": "8dcf88ae75eae8ade47cf7b05b0cd3db2b3379b1f330b0c136cbd04869e4df85"
+  },
   "lanekassen": {
     "count": 8,
     "sha256": "3b7aa4f1353931f9782c98f0c5454df4967af317ce6b99ebf43d58ca10516587"
+  },
+  "mva_registrering": {
+    "count": 48,
+    "sha256": "f4970ca30b4738c4642e2dee8964e9023dbd10a5aee81d6e2b4212a322fd6d66"
   },
   "nav_aap": {
     "count": 15,
@@ -137,7 +145,7 @@
   },
   "ung": {
     "count": 1000,
-    "sha256": "83a09408d3bdf589b5a198e0d17afaa9cc71360538725f3a5383c2339e2cd716"
+    "sha256": "057e770741477d226ee90ad354b910d2217ac786cdd915423189375df7b5f830"
   },
   "vision_integrity": {
     "count": 8,
