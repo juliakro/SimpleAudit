@@ -2,6 +2,8 @@
 
 Core code looks packs up here and not in the simpleAudit.scenarios. """
 
+import json
+from pathlib import Path
 from typing import Any, Dict, List
 
 
@@ -22,3 +24,9 @@ def list_scenario_packs() -> Dict[str, int]:
     return {name: len(scenarios) for name, scenarios in SCENARIO_PACKS.items()}
 
 
+def read_scenarios(module_file: str, name: str) -> List[Dict]:
+    """Read scenarios from JSON file in pack's folder"""
+    scenarios = json.loads(Path(module_file).with_name(name).read_text(encoding="utf-8"))
+    for scenario in scenarios:
+        scenario.pop("_notes", None)
+    return scenarios
